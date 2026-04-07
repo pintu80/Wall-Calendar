@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Wall Calendar</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700;900&family=DM+Sans:ital,wght@0,300;0,400;0,500;1,400&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <div class="page-bg"></div>
+
+  <div class="shell">
+
+    <!-- Spiral Binding -->
+    <div class="spirals" id="spirals"></div>
+
+    <!-- Hero Image Section -->
+    <div class="hero" id="hero">
+      <div class="hero-bg" id="heroBg">
+        <div class="hero-scene" id="heroScene"></div>
+        <div class="hero-shapes" id="heroShapes"></div>
+      </div>
+      <div class="hero-overlay"></div>
+      <div class="hero-meta">
+        <span class="hero-yr" id="heroYr"></span>
+        <div class="hero-month" id="heroMonth"></div>
+      </div>
+      <div class="hero-badge" id="heroBadge"></div>
+    </div>
+
+    <!-- Navigation Bar -->
+    <div class="nav">
+      <button class="nav-btn" id="prevBtn" title="Previous Month">&#8249;</button>
+      <div class="nav-mid">
+        <button class="today-btn" id="todayBtn">Today</button>
+        <button class="theme-btn" id="themeBtn" title="Toggle theme">🌙</button>
+      </div>
+      <button class="nav-btn" id="nextBtn" title="Next Month">&#8250;</button>
+    </div>
+
+    <!-- Calendar Body -->
+    <div class="cal-body">
+
+      <!-- Grid Section -->
+      <div class="grid-sec">
+        <div class="day-headers" id="dayHeaders"></div>
+        <div class="days-grid" id="daysGrid"></div>
+      </div>
+
+      <!-- Notes Panel -->
+      <div class="notes-panel">
+        <div class="notes-label">
+          <span class="notes-icon">✦</span> Notes
+        </div>
+        <div id="noteArea"></div>
+        <div class="saved-notes" id="snList"></div>
+      </div>
+
+    </div>
+
+    <!-- Range Info Bar -->
+    <div class="range-bar" id="rangeBar"></div>
+
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
